@@ -1,0 +1,11 @@
+Name,Email,Password,ExpectedResult
+Jonathan Doe,[jonathan@test.com](mailto:jonathan@test.com),TestPass1234,Success
+Existing User,[existing@test.com](mailto:existing@test.com),TestPass1234,Duplicate Email
+Invalid Email,usertest.com,TestPass1234,Invalid Email Format
+Weak Password,[user1@test.com](mailto:user1@test.com),password,Weak Password
+Short Password,[user2@test.com](mailto:user2@test.com),Pass12345,Password Too Short
+Uppercase Email,[USER@TEST.COM](mailto:USER@TEST.COM),TestPass1234,Convert To Lowercase
+Unicode User,नितिन कुमार,nitinPass1234,Unicode Handling
+Leading Spaces,"  [user3@test.com](mailto:user3@test.com)  ",TestPass1234,Trim Spaces
+Special Characters,"<script>alert(1)</script>@test.com",TestPass1234,Reject Invalid Input
+Long Email,[veryveryverylongemailaddress@testexampledomain.com](mailto:veryveryverylongemailaddress@testexampledomain.com),TestPass1234,Handle Long Email
